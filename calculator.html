@@ -1,11 +1,21 @@
 <!DOCTYPE html>
 <html lang="bg">
 <head>
+        <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z6R6LR0ZLG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-Z6R6LR0ZLG');
+</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://maps.googleapis.com https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://maps.googleapis.com https://www.google.com; frame-src https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self';">
-    <title>Калкулатор на цени - Пътна Помощ Матю ЕООД | 24/7 Репатриране София, Годеч, Калотина</title>
-    <meta name="description" content="Изчислете цената на пътна помощ онлайн. Репатриране, вадене от канавка, подаване на ток. Без скрити такси - калкулатор на цени за пътна помощ Матю.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://maps.googleapis.com https://www.google.com https://www.gstatic.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://maps.googleapis.com https://www.google.com; frame-src https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="robots" content="noindex, follow">
+        <title>Калкулатор цени — Пътна помощ Матю</title>
+        <meta name="description" content="Изчислете цена за репатриране и услуги онлайн. Без скрити такси.">
     <meta name="keywords" content="калкулатор цени, пътна помощ, репатриране, годеч, калотина, петрохан, костинброд, цена">
     <link rel="canonical" href="https://matiyhelp.bg/calculator.html">
     <link rel="alternate" hreflang="bg" href="https://matiyhelp.bg/calculator.html">
@@ -38,7 +48,7 @@
                 "provider": {
                     "@type": "Organization",
                     "name": "Пътна Помощ - Матю ЕООД",
-                    "telephone": "+359888314855"
+                    "telephone": "+359 888 314 855"
                 }
             },
             {
@@ -55,7 +65,7 @@
                         "@type": "ListItem",
                         "position": 1,
                         "name": "Начало",
-                        "item": "https://matiyhelp.bg/index.html"
+                        "item": "https://matiyhelp.bg/"
                     },
                     {
                         "@type": "ListItem",
@@ -69,20 +79,43 @@
     }
     </script>
 
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://moverstudio.online/#organization",
+            "name": "Mover Studio",
+            "url": "https://moverstudio.online",
+            "logo": "https://moverstudio.online/logo.png",
+            "sameAs": ["https://www.facebook.com/moverstudio"]
+        }
+        </script>
+
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "url": "https://matiyhelp.bg",
+            "creator": { "@id": "https://moverstudio.online/#organization" }
+        }
+        </script>
+
     <style>
         :root {
-            --primary: #E63946;
-            --primary-dark: #9D0208;
-            --secondary: #050505;
-            --accent: #8C5A00;
-            --text: #333;
-            --text-light: #666;
+            --primary: #F5C400;
+            --primary-dark: #D4A800;
+            --secondary: #111111;
+            --accent: #F5C400;
+            --text: #222222;
+            --text-light: #555555;
             --bg: #FFFFFF;
-            --bg-alt: #F8F8F8;
+            --bg-alt: #F2F2F2;
             --success: #047857;
-            --warning: #F59E0B;
-            --shadow: rgba(0,0,0,0.1);
-            --shadow-lg: rgba(0,0,0,0.15);
+            --warning: #F5C400;
+            --shadow: rgba(0,0,0,0.12);
+            --shadow-lg: rgba(0,0,0,0.2);
+            --brand-yellow: #F5C400;
+            --brand-black: #111111;
         }
 
         * {
@@ -140,13 +173,13 @@
 
         /* Header */
         .header {
-            background: linear-gradient(135deg, var(--secondary) 0%, #2A2A2A 100%);
-            color: white;
-            padding: 1rem 0;
-            position: sticky;
-            top: 0;
+            background: var(--brand-yellow);
+            color: var(--brand-black);
+            padding: 0.85rem 0;
+            position: relative;
             z-index: 1000;
-            box-shadow: 0 4px 20px var(--shadow-lg);
+            box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+            border-bottom: 4px solid var(--brand-black);
         }
 
         .header-top {
@@ -162,11 +195,14 @@
         .logo {
             font-size: 1.5rem;
             font-weight: 800;
-            color: var(--accent);
+            color: var(--brand-black);
             text-decoration: none;
             display: flex;
             align-items: center;
             gap: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 900;
         }
 
         .logo-icon {
@@ -183,10 +219,10 @@
         .phone-number {
             font-size: clamp(1.25rem, 3vw, 2rem);
             font-weight: 800;
-            color: var(--primary);
+            color: var(--brand-black);
             text-decoration: none;
             letter-spacing: 1px;
-            animation: pulse 2s ease-in-out infinite;
+            font-weight: 900;
         }
 
         @keyframes pulse {
@@ -195,14 +231,15 @@
         }
 
         .emergency-badge {
-            background: var(--primary);
+            background: var(--brand-black);
+            color: var(--brand-yellow);
             padding: 0.5rem 1rem;
-            border-radius: 50px;
-            font-weight: 700;
+            border-radius: 4px;
+            font-weight: 800;
             font-size: 0.875rem;
             text-transform: uppercase;
             letter-spacing: 1px;
-            box-shadow: 0 4px 15px rgba(255,69,0,0.4);
+            box-shadow: none;
         }
 
         .emergency-text {
@@ -274,7 +311,7 @@
             color: white;
             padding: 3rem;
             border-radius: 16px;
-            box-shadow: 0 8px 40px rgba(255,69,0,0.3);
+            box-shadow: 0 8px 40px rgba(0,0,0,0.25);
             max-width: 700px;
             margin: 2rem auto;
         }
@@ -547,12 +584,12 @@
         }
 
         .floating-cta a {
-            background: var(--primary);
-            color: white;
+            background: var(--brand-yellow);
+            color: var(--brand-black);
             width: 60px;
             height: 60px;
             border-radius: 50%;
-            box-shadow: 0 8px 30px rgba(255,69,0,0.5);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.35);
             text-decoration: none;
             font-weight: 700;
             display: flex;
@@ -564,7 +601,7 @@
 
         .floating-cta a:hover {
             background: var(--primary-dark);
-            box-shadow: 0 12px 40px rgba(255,69,0,0.6);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.4);
         }
 
         /* Floating Location Button */
@@ -718,7 +755,7 @@
                 <span>Пътна Помощ Матю</span>
             </a>
             <div class="emergency-contact">
-                <a href="tel:0888314855" class="phone-number">📞 0888 31 48 55</a>
+                <a href="tel:+359888314855" class="phone-number">📞 +359 888 314 855</a>
                 <span class="emergency-badge">24/7</span>
                 <p class="emergency-text">На разположение</p>
             </div>
@@ -755,10 +792,10 @@
                     <label for="vehicleWeight">Тегло на МПС</label>
                     <select id="vehicleWeight" required>
                         <option value="">Изберете тегло...</option>
-                        <option value="1.20">До 2000 кг - €1.20/км</option>
-                        <option value="1.50">До 2500 кг - €1.50/км</option>
-                        <option value="1.70">До 3000 кг - €1.70/км</option>
-                        <option value="2.50">Над 3000 кг - €2.50/км</option>
+                        <option value="1.50">До 2000 кг - €1.50/км</option>
+                        <option value="1.80">До 2500 кг - €1.80/км</option>
+                        <option value="2.00">До 3000 кг - €2.00/км</option>
+                        <option value="3.00">Над 3000 кг - €3.00/км</option>
                     </select>
                 </div>
 
@@ -774,20 +811,20 @@
                     <label>Допълнителни услуги</label>
                     <div class="checkbox-group">
                         <label class="checkbox-label">
-                            <input type="checkbox" id="ditch" value="80">
-                            <span>Вадене от канавка/дере - €80.00</span>
+                            <input type="checkbox" id="ditch" value="100">
+                            <span>Вадене от канавка/дере - от €100.00</span>
                         </label>
                         <label class="checkbox-label">
-                            <input type="checkbox" id="flipped" value="130">
-                            <span>Обърнато МПС (канавка/дере) - €130.00</span>
+                            <input type="checkbox" id="flipped" value="150">
+                            <span>Обърнато МПС (канавка/дере) - от €150.00</span>
                         </label>
                         <label class="checkbox-label">
-                            <input type="checkbox" id="flippedRoad" value="70">
-                            <span>Обърнато МПС (асфалт) - €70.00</span>
+                            <input type="checkbox" id="flippedRoad" value="100">
+                            <span>Обърнато МПС (асфалт) - от €100.00</span>
                         </label>
                         <label class="checkbox-label">
-                            <input type="checkbox" id="loading" value="70">
-                            <span>Товаро/разтоварни дейности след ПТП - €70.00</span>
+                            <input type="checkbox" id="loading" value="100">
+                            <span>Товаро/разтоварни дейности след ПТП - от €100.00</span>
                         </label>
                         <label class="checkbox-label">
                             <input type="checkbox" id="noHook" value="20">
@@ -799,7 +836,7 @@
                         </label>
                         <label class="checkbox-label">
                             <input type="checkbox" id="night">
-                            <span>Нощна тарифа (22:00 - 07:00) +50%</span>
+                            <span>Нощна тарифа (22:00 - 07:00) +30%</span>
                         </label>
                     </div>
                 </div>
@@ -841,42 +878,42 @@
                 <tbody>
                     <tr>
                         <td>Репатриране МПС до 2000 кг</td>
-                        <td class="price-cell">€1.20/км</td>
-                        <td>Двупосочно таксуване</td>
+                        <td class="price-cell">€1.50/км</td>
+                        <td>Двупосочно • мин. €70</td>
                     </tr>
                     <tr>
                         <td>Репатриране МПС до 2500 кг</td>
-                        <td class="price-cell">€1.50/км</td>
-                        <td>Двупосочно таксуване</td>
+                        <td class="price-cell">€1.80/км</td>
+                        <td>Двупосочно • мин. €90</td>
                     </tr>
                     <tr>
                         <td>Репатриране МПС до 3000 кг</td>
-                        <td class="price-cell">€1.70/км</td>
-                        <td>Двупосочно таксуване</td>
+                        <td class="price-cell">€2.00/км</td>
+                        <td>Двупосочно • мин. €120</td>
                     </tr>
                     <tr>
                         <td>Репатриране МПС над 3000 кг</td>
-                        <td class="price-cell">€2.50/км</td>
-                        <td>Двупосочно таксуване</td>
+                        <td class="price-cell">€3.00/км</td>
+                        <td>Двупосочно • мин. €250</td>
                     </tr>
                     <tr>
                         <td>Вадене от канавка/дере</td>
-                        <td class="price-cell">€80.00</td>
+                        <td class="price-cell">от €100.00</td>
                         <td>Еднократно</td>
                     </tr>
                     <tr>
                         <td>Вадене обърнато МПС (канавка/дере)</td>
-                        <td class="price-cell">€130.00</td>
+                        <td class="price-cell">от €150.00</td>
                         <td>Еднократно</td>
                     </tr>
                     <tr>
                         <td>Обърнато МПС от асфалт</td>
-                        <td class="price-cell">€70.00</td>
+                        <td class="price-cell">от €100.00</td>
                         <td>Еднократно</td>
                     </tr>
                     <tr>
                         <td>Товаро/разтоварни дейности</td>
-                        <td class="price-cell">€70.00</td>
+                        <td class="price-cell">от €100.00</td>
                         <td>Еднократно</td>
                     </tr>
                     <tr>
@@ -891,27 +928,27 @@
                     </tr>
                     <tr>
                         <td>Подаване на ток</td>
-                        <td class="price-cell">€25.00 + €1.20/км</td>
+                        <td class="price-cell">€30.00 + €1.50/км</td>
                         <td>Еднократно + км</td>
                     </tr>
                     <tr>
                         <td>Доставка на гориво</td>
-                        <td class="price-cell">Цена гориво + €1.20/км</td>
+                        <td class="price-cell">Цена гориво + €1.50/км</td>
                         <td>Гориво + км</td>
                     </tr>
                     <tr>
                         <td>Смяна на гума</td>
-                        <td class="price-cell">€25.00 + €1.20/км</td>
+                        <td class="price-cell">€30.00/бр + €1.50/км</td>
                         <td>Еднократно + км</td>
                     </tr>
                     <tr>
                         <td>Нощна тарифа (22:00 - 07:00)</td>
-                        <td class="price-cell">+50%</td>
+                        <td class="price-cell">+30%</td>
                         <td>Надценка над крайната сума</td>
                     </tr>
                     <tr>
                         <td>Забавяне (не по наша вина)</td>
-                        <td class="price-cell">€30.00/час</td>
+                        <td class="price-cell">€40.00/час</td>
                         <td>За всеки започнал час</td>
                     </tr>
                 </tbody>
@@ -942,7 +979,7 @@
             <div class="contact-card">
                 <div class="icon">📞</div>
                 <h3>Телефон</h3>
-                <a href="tel:0888314855">0888 31 48 55</a>
+                <a href="tel:+359888314855">+359 888 314 855</a>
                 <p style="margin-top: 0.5rem; color: var(--text-light);">Денонощно 24/7</p>
             </div>
 
@@ -1026,7 +1063,7 @@
             <div class="footer-section">
                 <h3>Контакти</h3>
                 <ul>
-                    <li>📞 <a href="tel:0888314855">0888 31 48 55</a></li>
+                    <li>📞 <a href="tel:+359888314855">+359 888 314 855</a></li>
                     <li>📍 ул. Република 23, Годеч</li>
                     <li>🕐 24/7 Денонощно</li>
                     <li>💳 Брой / Карта / Revolut</li>
@@ -1042,7 +1079,7 @@
 
     <!-- Floating CTA -->
     <div class="floating-cta">
-        <a href="tel:0888314855">
+        <a href="tel:+359888314855">
             📞
         </a>
     </div>
@@ -1068,10 +1105,10 @@
             // Calculate base price (round trip) with minimums per weight category
             const distanceCost = weightRate * distance * 2; // round trip
             let minKmPrice = 0;
-            if (Math.abs(weightRate - 1.2) < 0.001) minKmPrice = 60; // до 2000 кг
-            else if (Math.abs(weightRate - 1.5) < 0.001) minKmPrice = 80; // 2000-2500 кг
-            else if (Math.abs(weightRate - 1.7) < 0.001) minKmPrice = 110; // 2500-3000 кг
-            else if (Math.abs(weightRate - 2.5) < 0.001) minKmPrice = 250; // над 3000 кг
+            if (Math.abs(weightRate - 1.5) < 0.001) minKmPrice = 70; // до 2000 кг
+            else if (Math.abs(weightRate - 1.8) < 0.001) minKmPrice = 90; // 2000-2500 кг
+            else if (Math.abs(weightRate - 2.0) < 0.001) minKmPrice = 120; // 2500-3000 кг
+            else if (Math.abs(weightRate - 3.0) < 0.001) minKmPrice = 250; // над 3000 кг
 
             let basePrice = distanceCost;
             let minNote = '';
@@ -1087,20 +1124,20 @@
 
             // Add extras
             if (document.getElementById('ditch').checked) {
-                extras += 80;
-                breakdown.push('Вадене от канавка: €80.00');
+                extras += 100;
+                breakdown.push('Вадене от канавка: от €100.00');
             }
             if (document.getElementById('flipped').checked) {
-                extras += 130;
-                breakdown.push('Обърнато МПС (канавка): €130.00');
+                extras += 150;
+                breakdown.push('Обърнато МПС (канавка): от €150.00');
             }
             if (document.getElementById('flippedRoad').checked) {
-                extras += 70;
-                breakdown.push('Обърнато МПС (асфалт): €70.00');
+                extras += 100;
+                breakdown.push('Обърнато МПС (асфалт): от €100.00');
             }
             if (document.getElementById('loading').checked) {
-                extras += 70;
-                breakdown.push('Товаро/разтоварни дейности: €70.00');
+                extras += 100;
+                breakdown.push('Товаро/разтоварни дейности: от €100.00');
             }
             if (document.getElementById('noHook').checked) {
                 extras += 20;
@@ -1116,9 +1153,9 @@
 
             // Night surcharge
             if (document.getElementById('night').checked) {
-                const nightSurcharge = subtotal * 0.5;
+                const nightSurcharge = subtotal * 0.3;
                 total = subtotal + nightSurcharge;
-                breakdown.push(`Нощна тарифа (+50%): €${nightSurcharge.toFixed(2)}`);
+                breakdown.push(`Нощна тарифа (+30%): €${nightSurcharge.toFixed(2)}`);
             }
 
             // Display result

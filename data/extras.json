@@ -6,7 +6,7 @@
       "name_en": "Ditch extraction",
       "name_ro": "Extracție din șanț",
       "name_tr": "Hendekten çıkarma",
-      "price": 80,
+      "price": 100,
       "currency": "EUR",
       "unit_bg": "еднократно",
       "unit_en": "one-time",
@@ -24,7 +24,7 @@
       "name_en": "Flipped vehicle (ditch)",
       "name_ro": "Vehicul răsturnat (șanț)",
       "name_tr": "Devrilmiş araç (hendek)",
-      "price": 130,
+      "price": 150,
       "currency": "EUR",
       "unit_bg": "еднократно",
       "unit_en": "one-time",
@@ -42,7 +42,7 @@
       "name_en": "Flipped vehicle (road)",
       "name_ro": "Vehicul răsturnat (șosea)",
       "name_tr": "Devrilmiş araç (yol)",
-      "price": 70,
+      "price": 100,
       "currency": "EUR",
       "unit_bg": "еднократно",
       "unit_en": "one-time",
@@ -56,7 +56,7 @@
       "name_en": "Loading/unloading after accident",
       "name_ro": "Încărcare/descărcare după accident",
       "name_tr": "Kaza sonrası yükleme/boşaltma",
-      "price": 70,
+      "price": 100,
       "currency": "EUR",
       "unit_bg": "еднократно",
       "unit_en": "one-time",
@@ -98,14 +98,14 @@
       "name_en": "Jump start",
       "name_ro": "Pornire cu cabluri",
       "name_tr": "Akü takviyesi",
-      "price": 25,
+      "price": 30,
       "currency": "EUR",
       "unit_bg": "еднократно + километри",
       "unit_en": "one-time + kilometers",
       "unit_ro": "o singură dată + kilometri",
       "unit_tr": "tek seferlik + kilometre",
       "category": "roadside_service",
-      "additional_charge": "1.20 EUR/km"
+      "additional_charge": "1.50 EUR/km"
     },
     {
       "id": "fuel_delivery",
@@ -120,7 +120,7 @@
       "unit_ro": "preț combustibil + kilometri",
       "unit_tr": "yakıt fiyatı + kilometre",
       "category": "roadside_service",
-      "additional_charge": "1.20 EUR/km"
+      "additional_charge": "1.50 EUR/km"
     },
     {
       "id": "tire_change",
@@ -128,20 +128,20 @@
       "name_en": "Flat tire change",
       "name_ro": "Schimbare anvelopă spartă",
       "name_tr": "Patlak lastik değişimi",
-      "price": 25,
+      "price": 30,
       "currency": "EUR",
       "unit_bg": "еднократно + километри",
       "unit_en": "one-time + kilometers",
       "unit_ro": "o singură dată + kilometri",
       "unit_tr": "tek seferlik + kilometre",
       "category": "roadside_service",
-      "additional_charge": "1.20 EUR/km"
+      "additional_charge": "1.50 EUR/km"
     }
   ],
   "weight_categories": [
     {
       "max_kg": 2000,
-      "rate": 1.20,
+      "rate": 1.50,
       "label_bg": "До 2000 кг",
       "label_en": "Up to 2000 kg",
       "label_ro": "Până la 2000 kg",
@@ -149,7 +149,7 @@
     },
     {
       "max_kg": 2500,
-      "rate": 1.50,
+      "rate": 1.80,
       "label_bg": "До 2500 кг",
       "label_en": "Up to 2500 kg",
       "label_ro": "Până la 2500 kg",
@@ -157,7 +157,7 @@
     },
     {
       "max_kg": 3000,
-      "rate": 1.70,
+      "rate": 2.00,
       "label_bg": "До 3000 кг",
       "label_en": "Up to 3000 kg",
       "label_ro": "Până la 3000 kg",
@@ -165,7 +165,7 @@
     },
     {
       "max_kg": 99999,
-      "rate": 2.50,
+      "rate": 3.00,
       "label_bg": "Над 3000 кг",
       "label_en": "Over 3000 kg",
       "label_ro": "Peste 3000 kg",
@@ -175,7 +175,7 @@
   "surcharges": {
     "night": {
       "type": "percentage",
-      "value": 50,
+      "value": 30,
       "hours_bg": "22:00 - 07:00",
       "hours_en": "10 PM - 7 AM",
       "hours_ro": "22:00 - 07:00",
@@ -187,7 +187,7 @@
     },
     "waiting": {
       "type": "fixed",
-      "value": 30,
+      "value": 40,
       "unit_bg": "за всеки започнал час",
       "unit_en": "per started hour",
       "unit_ro": "per oră începută",

@@ -1,9 +1,18 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="bg">
 <head>
+        <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z6R6LR0ZLG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-Z6R6LR0ZLG');
+</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://maps.googleapis.com https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://maps.googleapis.com https://www.google.com; frame-src https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://maps.googleapis.com https://www.google.com https://www.gstatic.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://maps.googleapis.com https://www.google.com; frame-src https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self';">
     <title>Често Задавани Въпроси - Пътна Помощ Матю ЕООД</title>
     <meta name="description" content="Отговори на често задавани въпроси за услугите на Пътна Помощ Матю ЕООД. Научете повече за нашите услуги, цени и условия.">
     <meta name="keywords" content="често задавани въпроси, FAQ, пътна помощ, цени, услуги, условия">
@@ -14,6 +23,27 @@
     <meta property="og:type" content="website">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
 
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://moverstudio.online/#organization",
+            "name": "Mover Studio",
+            "url": "https://moverstudio.online",
+            "logo": "https://moverstudio.online/logo.png",
+            "sameAs": ["https://www.facebook.com/moverstudio"]
+        }
+        </script>
+
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "url": "https://matiyhelp.bg",
+            "creator": { "@id": "https://moverstudio.online/#organization" }
+        }
+        </script>
+
     <style>
         * {
             margin: 0;
@@ -22,18 +52,20 @@
         }
 
         :root {
-            --primary: #E63946;
-            --primary-dark: #9D0208;
-            --secondary: #050505;
-            --accent: #8C5A00;
-            --text: #333;
-            --text-light: #666;
+            --primary: #F5C400;
+            --primary-dark: #D4A800;
+            --secondary: #111111;
+            --accent: #F5C400;
+            --text: #222222;
+            --text-light: #555555;
             --bg: #FFFFFF;
-            --bg-alt: #F8F8F8;
+            --bg-alt: #F2F2F2;
             --success: #047857;
-            --warning: #F59E0B;
-            --shadow: rgba(0,0,0,0.1);
-            --shadow-lg: rgba(0,0,0,0.15);
+            --warning: #F5C400;
+            --shadow: rgba(0,0,0,0.12);
+            --shadow-lg: rgba(0,0,0,0.2);
+            --brand-yellow: #F5C400;
+            --brand-black: #111111;
         }
 
         /* Skip link for accessibility */
@@ -67,11 +99,14 @@
         .logo {
             font-size: 1.5rem;
             font-weight: 800;
-            color: var(--accent);
+            color: var(--brand-black);
             text-decoration: none;
             display: flex;
             align-items: center;
             gap: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 900;
         }
 
         .logo-icon {
@@ -87,10 +122,10 @@
         .phone-number {
             font-size: clamp(1.25rem, 3vw, 2rem);
             font-weight: 800;
-            color: var(--primary);
+            color: var(--brand-black);
             text-decoration: none;
             letter-spacing: 1px;
-            animation: pulse 2s ease-in-out infinite;
+            font-weight: 900;
         }
 
         @keyframes pulse {
@@ -99,14 +134,15 @@
         }
 
         .emergency-badge {
-            background: var(--primary);
+            background: var(--brand-black);
+            color: var(--brand-yellow);
             padding: 0.5rem 1rem;
-            border-radius: 50px;
-            font-weight: 700;
+            border-radius: 4px;
+            font-weight: 800;
             font-size: 0.875rem;
             text-transform: uppercase;
             letter-spacing: 1px;
-            box-shadow: 0 4px 15px rgba(255,69,0,0.4);
+            box-shadow: none;
         }
 
         /* Breadcrumbs */
@@ -295,7 +331,7 @@
 
         .btn {
             padding: 1rem 2rem;
-            border-radius: 50px;
+            border-radius: 4px;
             font-weight: 700;
             font-size: 1.1rem;
             text-decoration: none;
@@ -464,12 +500,12 @@
         }
 
         .floating-cta a {
-            background: var(--primary);
-            color: white;
+            background: var(--brand-yellow);
+            color: var(--brand-black);
             width: 60px;
             height: 60px;
             border-radius: 50%;
-            box-shadow: 0 8px 30px rgba(255,69,0,0.5);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.35);
             text-decoration: none;
             font-weight: 700;
             display: flex;
@@ -481,7 +517,7 @@
 
         .floating-cta a:hover {
             background: var(--primary-dark);
-            box-shadow: 0 12px 40px rgba(255,69,0,0.6);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.4);
         }
 
         /* Floating Location Button */
@@ -556,7 +592,7 @@
                             "@type": "ListItem",
                             "position": 1,
                             "name": "Начало",
-                            "item": "https://matiyhelp.bg/index.html"
+                            "item": "https://matiyhelp.bg/"
                         },
                         {
                             "@type": "ListItem",
@@ -646,7 +682,7 @@
                 <span>Пътна Помощ Матю</span>
             </a>
             <div class="emergency-contact">
-                <a href="tel:0888314855" class="phone-number">📞 0888 31 48 55</a>
+                <a href="tel:+359888314855" class="phone-number">📞 +359 888 314 855</a>
                 <span class="emergency-badge">24/7 репатриране</span>
             </div>
         </div>
@@ -734,7 +770,7 @@
                             <p>Нашите цени се формират от:</p>
                             <ul>
                                 <li><strong>Базова цена за услугата</strong> - фиксирана сума за конкретната услуга</li>
-                                <li><strong>Километраж</strong> - €1.20 за километър (в двете посоки)</li>
+                                <li><strong>Километраж</strong> - от €1.50 за километър (в двете посоки)</li>
                                 <li><strong>Допълнителни услуги</strong> - според каталога</li>
                             </ul>
                             <div class="highlight-box">
@@ -913,7 +949,7 @@
                 <div class="contact-card">
                     <div class="icon">📞</div>
                     <h3>Телефон</h3>
-                    <a href="tel:0888314855">0888 31 48 55</a>
+                    <a href="tel:+359888314855">+359 888 314 855</a>
                     <p style="margin-top: 0.5rem; color: var(--text-light);">Денонощно 24/7</p>
                 </div>
 
@@ -955,7 +991,7 @@
         <div class="contact-cta">
             <h3>Все още имате въпроси?</h3>
             <p>Не се колебайте да се свържете с нас. Нашият екип е готов да отговори на всички ваши въпроси.</p>
-            <a href="tel:0888314855" class="btn btn-primary">
+            <a href="tel:+359888314855" class="btn btn-primary">
                 📞 Обади се сега
             </a>
         </div>
@@ -1095,7 +1131,7 @@
 
     <!-- Floating CTA -->
     <div class="floating-cta">
-        <a href="tel:0888314855">
+        <a href="tel:+359888314855">
             📞
         </a>
     </div>

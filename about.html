@@ -1,9 +1,18 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="bg">
 <head>
+       <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z6R6LR0ZLG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-Z6R6LR0ZLG');
+</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://maps.googleapis.com https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://maps.googleapis.com https://www.google.com; frame-src https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://maps.googleapis.com https://www.google.com https://www.gstatic.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://maps.googleapis.com https://www.google.com; frame-src https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self';">
     <title>За Нас - Пътна Помощ Матю ЕООД</title>
     <meta name="description" content="Научете повече за Пътна Помощ Матю ЕООД. Над 10 години опит в пътната помощ. Професионален екип, лицензирана дейност, 24/7 поддръжка.">
     <meta name="keywords" content="за нас, пътна помощ Матю, история, екип, лиценз, опит">
@@ -14,6 +23,27 @@
     <meta property="og:type" content="website">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
 
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://moverstudio.online/#organization",
+            "name": "Mover Studio",
+            "url": "https://moverstudio.online",
+            "logo": "https://moverstudio.online/logo.png",
+            "sameAs": ["https://www.facebook.com/moverstudio"]
+        }
+        </script>
+
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "url": "https://matiyhelp.bg",
+            "creator": { "@id": "https://moverstudio.online/#organization" }
+        }
+        </script>
+
     <style>
         * {
             margin: 0;
@@ -22,18 +52,20 @@
         }
 
         :root {
-            --primary: #E63946;
-            --primary-dark: #9D0208;
-            --secondary: #050505;
-            --accent: #8C5A00;
-            --text: #333;
-            --text-light: #666;
+            --primary: #F5C400;
+            --primary-dark: #D4A800;
+            --secondary: #111111;
+            --accent: #F5C400;
+            --text: #222222;
+            --text-light: #555555;
             --bg: #FFFFFF;
-            --bg-alt: #F8F8F8;
+            --bg-alt: #F2F2F2;
             --success: #047857;
-            --warning: #F59E0B;
-            --shadow: rgba(0,0,0,0.1);
-            --shadow-lg: rgba(0,0,0,0.15);
+            --warning: #F5C400;
+            --shadow: rgba(0,0,0,0.12);
+            --shadow-lg: rgba(0,0,0,0.2);
+            --brand-yellow: #F5C400;
+            --brand-black: #111111;
         }
 
         .header-top {
@@ -49,11 +81,14 @@
         .logo {
             font-size: 1.5rem;
             font-weight: 800;
-            color: var(--accent);
+            color: var(--brand-black);
             text-decoration: none;
             display: flex;
             align-items: center;
             gap: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 900;
         }
 
         .logo-icon {
@@ -69,10 +104,10 @@
         .phone-number {
             font-size: clamp(1.25rem, 3vw, 2rem);
             font-weight: 800;
-            color: var(--primary);
+            color: var(--brand-black);
             text-decoration: none;
             letter-spacing: 1px;
-            animation: pulse 2s ease-in-out infinite;
+            font-weight: 900;
         }
 
         @keyframes pulse {
@@ -81,14 +116,15 @@
         }
 
         .emergency-badge {
-            background: var(--primary);
+            background: var(--brand-black);
+            color: var(--brand-yellow);
             padding: 0.5rem 1rem;
-            border-radius: 50px;
-            font-weight: 700;
+            border-radius: 4px;
+            font-weight: 800;
             font-size: 0.875rem;
             text-transform: uppercase;
             letter-spacing: 1px;
-            box-shadow: 0 4px 15px rgba(255,69,0,0.4);
+            box-shadow: none;
         }
 
         /* Breadcrumbs */
@@ -113,8 +149,9 @@
 
         /* Hero Section */
         .hero {
-            background: linear-gradient(135deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.5) 100%),
-                        url('images/about-hero.jpg');
+            background:
+                linear-gradient(105deg, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.5) 100%),
+                url('images/webp/mat4.webp');
             background-size: cover;
             background-position: center;
             color: white;
@@ -411,7 +448,7 @@
 
         /* CTA Section */
         .cta-section {
-            background: linear-gradient(135deg, var(--secondary) 0%, #2A2A2A 100%);
+            background: var(--brand-yellow);
             color: white;
             padding: 4rem 0;
             text-align: center;
@@ -435,7 +472,7 @@
 
         .btn {
             padding: 1rem 2rem;
-            border-radius: 50px;
+            border-radius: 4px;
             font-weight: 700;
             font-size: 1.1rem;
             text-decoration: none;
@@ -450,12 +487,12 @@
         .btn-primary {
             background: var(--primary);
             color: white;
-            box-shadow: 0 4px 20px rgba(255,69,0,0.4);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.25);
         }
 
         .btn-primary:hover {
             background: var(--primary-dark);
-            box-shadow: 0 6px 25px rgba(255,69,0,0.5);
+            box-shadow: 0 6px 25px rgba(0,0,0,0.35);
             transform: translateY(-2px);
         }
 
@@ -625,12 +662,12 @@
         }
 
         .floating-cta a {
-            background: var(--primary);
-            color: white;
+            background: var(--brand-yellow);
+            color: var(--brand-black);
             width: 60px;
             height: 60px;
             border-radius: 50%;
-            box-shadow: 0 8px 30px rgba(255,69,0,0.5);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.35);
             text-decoration: none;
             font-weight: 700;
             display: flex;
@@ -642,7 +679,7 @@
 
         .floating-cta a:hover {
             background: var(--primary-dark);
-            box-shadow: 0 12px 40px rgba(255,69,0,0.6);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.4);
         }
 
         /* Floating Location Button */
@@ -717,7 +754,7 @@
                             "@type": "ListItem",
                             "position": 1,
                             "name": "Начало",
-                            "item": "https://matiyhelp.bg/index.html"
+                            "item": "https://matiyhelp.bg/"
                         },
                         {
                             "@type": "ListItem",
@@ -767,7 +804,7 @@
                 <span>Пътна Помощ Матю</span>
             </a>
             <div class="emergency-contact">
-                <a href="tel:0888314855" class="phone-number">📞 0888 31 48 55</a>
+                <a href="tel:+359888314855" class="phone-number">📞 +359 888 314 855</a>
                 <span class="emergency-badge">24/7 Аварийна помощ</span>
             </div>
         </div>
@@ -782,7 +819,7 @@
     <section class="hero">
         <div class="hero-content">
             <h1 class="hero-title">За Нас</h1>
-            <p class="hero-subtitle">Над 10 години опит в пътната помощ. Вашият надежден партньор на пътя.</p>
+            <p class="hero-subtitle"> Вашият надежден партньор на пътя.</p>
         </div>
     </section>
 
@@ -793,39 +830,17 @@
             <div class="story-section">
                 <div class="story-content">
                     <h3>Нашата История</h3>
-                    <p>Пътна Помощ Матю ЕООД е основана през 2014 година с ясната мисия да предоставя професионална и надеждна пътна помощ на всички, които се нуждаят от нея. Започнахме като малък екип от специалисти с една цел - да помогнем на хората в трудни моменти на пътя.</p>
+                    <p>Пътна Помощ Матю ЕООД е основана през 2019 година с ясната мисия да предоставя професионална и надеждна пътна помощ на всички.</p>
 
                     <p>През годините изградихме репутация на компания, на която може да се разчита. Нашият екип се състои от опитни механици и специалисти, които са преминали през стотици различни ситуации и винаги намират решение.</p>
 
-                    <p>Днес обслужваме хиляди клиенти годишно в района на София и околностите, като продължаваме да се развиваме и подобряваме услугите си.</p>
+                    <p>Днес обслужваме стотици клиенти годишно в района на София и околностите, като продължаваме да се развиваме и подобряваме услугите си.</p>
                 </div>
-                <div class="story-image">
-                    <img src="images/team-work.jpg" alt="Нашият екип в действие" loading="lazy" decoding="async">
-                </div>
+               
             </div>
         </section>
 
-        <!-- Stats Section -->
-        <section class="stats-section">
-            <div class="stats-grid">
-                <div class="stat-item">
-                    <span class="stat-number">10+</span>
-                    <span class="stat-label">Години Опит</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">5000+</span>
-                    <span class="stat-label">Доволни Клиенти</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">24/7</span>
-                    <span class="stat-label">на линия</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-number">8</span>
-                    <span class="stat-label">Обслужвани Района</span>
-                </div>
-            </div>
-        </section>
+      
 
         <!-- Values Section -->
         <section class="section section-alt">
@@ -873,77 +888,15 @@
             </div>
         </section>
 
-        <!-- Team Section -->
-        <section class="section">
-            <div class="section-header">
-                <h2 class="section-title">Нашият Екип</h2>
-                <p>Професионалисти, на които можете да разчитате</p>
-            </div>
 
-            <div class="team-grid">
-                <div class="team-member">
-                    <div class="team-photo">👨‍🔧</div>
-                    <h3 class="team-name">Матю Иванов</h3>
-                    <p class="team-role">Основател и Ръководител</p>
-                    <p class="team-description">С над 15 години опит в автомобилната индустрия. Специалист по тежкотоварни автомобили и извличане.</p>
-                </div>
-
-                <div class="team-member">
-                    <div class="team-photo">👨‍🔧</div>
-                    <h3 class="team-name">Георги Петров</h3>
-                    <p class="team-role">Старши Механик</p>
-                    <p class="team-description">Експерт по електрически системи и акумулатори. 10+ години опит с всички марки автомобили.</p>
-                </div>
-
-                <div class="team-member">
-                    <div class="team-photo">👨‍💼</div>
-                    <h3 class="team-name">Иван Димитров</h3>
-                    <p class="team-role">Диспечер</p>
-                    <p class="team-description">Координира всички повиквания 24/7. Осигурява бърза и точна комуникация с клиентите.</p>
-                </div>
-
-                <div class="team-member">
-                    <div class="team-photo">👨‍🔧</div>
-                    <h3 class="team-name">Димитър Стоянов</h3>
-                    <p class="team-role">Механик</p>
-                    <p class="team-description">Специалист по гуми и основни ремонти. Опитен в работа при всякакви условия.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- License Section -->
-        <section class="license-section">
-            <div class="license-content">
-                <h3>Лицензирана Дейност</h3>
-                <p>Пътна Помощ Матю ЕООД е регистрирана и лицензирана компания, която спазва всички законови изисквания и стандарти за качество.</p>
-
-                <div class="license-features">
-                    <div class="license-feature">
-                        <h4>📋 Регистрация</h4>
-                        <p>Регистрирана в Търговския регистър</p>
-                    </div>
-                    <div class="license-feature">
-                        <h4>💼 ДДС</h4>
-                        <p>Регистрирана по ДДС</p>
-                    </div>
-                    <div class="license-feature">
-                        <h4>🔒 Застраховка</h4>
-                        <p>Професионална застраховка</p>
-                    </div>
-                    <div class="license-feature">
-                        <h4>📊 Счетоводство</h4>
-                        <p>Правилно водено счетоводство</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+      
 
         <!-- CTA Section -->
         <section class="cta-section">
             <div class="cta-content">
                 <h3>Готови ли сте да ни се доверите?</h3>
                 <p>Свържете се с нас още сега и се убедете в професионализма ни. Ние сме тук, за да ви помогнем!</p>
-                <a href="tel:0888314855" class="btn btn-primary">
+                <a href="tel:+359888314855" class="btn btn-primary">
                     📞 Обади се сега
                 </a>
             </div>
@@ -961,7 +914,7 @@
             <div class="contact-card">
                 <div class="icon">📞</div>
                 <h3>Телефон</h3>
-                <a href="tel:0888314855">0888 31 48 55</a>
+                <a href="tel:+359888314855">+359 888 314 855</a>
                 <p style="margin-top: 0.5rem; color: var(--text-light);">Денонощно 24/7</p>
             </div>
 
@@ -1163,7 +1116,7 @@
             <div class="footer-section">
                 <h3>Контакти</h3>
                 <ul>
-                    <li>📞 <a href="tel:0888314855">0888 31 48 55</a></li>
+                    <li>📞 <a href="tel:+359888314855">+359 888 314 855</a></li>
                     <li>📍 ул. Република 23, Годеч</li>
                     <li>🕐 24/7 Денонощно</li>
                     <li>💳 Брой / Карта / Revolut</li>
@@ -1179,7 +1132,7 @@
 
     <!-- Floating CTA -->
     <div class="floating-cta">
-        <a href="tel:0888314855">
+        <a href="tel:+359888314855">
             📞
         </a>
     </div>
